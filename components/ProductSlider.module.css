@@ -1,0 +1,36 @@
+.wrap { position: relative; }
+.tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 22px; }
+.tab {
+  display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px;
+  border: 1.5px solid var(--line); border-radius: 999px; background: #fff;
+  font-weight: 600; font-size: 14.5px; color: var(--text-2);
+  transition: all 0.2s var(--ease);
+}
+.tab:hover { border-color: var(--red); color: var(--red); }
+.tabActive { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tabActive:hover { color: #fff; }
+.tabCount {
+  min-width: 22px; height: 22px; padding: 0 6px; border-radius: 11px; display: grid; place-items: center;
+  background: var(--red); color: #fff; font-size: 12px; font-weight: 800;
+}
+
+.track {
+  display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 3 * 22px) / 4);
+  gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  padding-bottom: 4px; scrollbar-width: none;
+}
+.track::-webkit-scrollbar { display: none; }
+.track > * { scroll-snap-align: start; }
+
+.arrows { display: flex; gap: 10px; }
+.arrow {
+  width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%;
+  border: 1.5px solid var(--line); background: #fff; color: var(--text);
+  transition: all 0.2s var(--ease);
+}
+.arrow:hover:not(:disabled) { background: var(--red); border-color: var(--red); color: #fff; }
+.arrow:disabled { opacity: 0.35; cursor: default; }
+
+@media (max-width: 1100px) { .track { grid-auto-columns: calc((100% - 2 * 18px) / 3); } }
+@media (max-width: 760px) { .track { grid-auto-columns: calc((100% - 18px) / 2); gap: 16px; } }
+@media (max-width: 480px) { .track { grid-auto-columns: 78%; } }
