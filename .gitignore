@@ -10,3 +10,5 @@
 next-env.d.ts.bak
 /_imggen
 _build.log
+
+.vercel
