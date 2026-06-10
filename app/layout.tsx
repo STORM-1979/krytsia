@@ -6,7 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import CartDrawer from '@/components/CartDrawer';
 
-const SITE = 'https://krytsia-drab.vercel.app';
+const SITE = 'https://krytsia-edc.vercel.app';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
