@@ -36,7 +36,7 @@
   position: absolute; top: 100%; left: 0; min-width: 210px;
   background: #fff; color: var(--text); border-radius: 0 0 var(--r-sm) var(--r-sm);
   box-shadow: var(--shadow); padding: 8px; opacity: 0; visibility: hidden;
-  transform: translateY(6px); transition: all 0.2s var(--ease); z-index: 40;
+  transform: translateY(6px); transition: all 0.2s var(--ease); z-index: 56; /* above .stick (55): the sticky main row covered the dropdown */
 }
 .topItem:hover .topDrop { opacity: 1; visibility: visible; transform: none; }
 .topDrop a { display: block; padding: 9px 12px; border-radius: var(--r-xs); font-weight: 500; color: var(--text-2); }
