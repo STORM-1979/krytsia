@@ -40,7 +40,9 @@
   transition: background 0.2s, transform 0.2s;
 }
 .social a:hover { background: var(--red); transform: translateY(-2px); }
-.social img { width: 19px; height: 19px; filter: brightness(0) invert(1); }
+/* иконки соцсетей — цветной квадрат с белым знаком: прежний filter превращал их в белые квадраты */
+.social img { width: 100%; height: 100%; border-radius: 50%; filter: grayscale(1); transition: filter 0.2s; }
+.social a:hover img { filter: none; }
 
 /* giant wordmark */
 .wordmark {
@@ -56,7 +58,8 @@
   padding: 22px 0; font-size: 13px;
 }
 .pay { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.pay img { height: 26px; width: auto; background: #fff; border-radius: 4px; padding: 3px 6px; }
+/* логотипы оплаты белые — на белой плашке их не было видно */
+.pay img { height: 26px; width: auto; background: transparent; border: 1px solid var(--line-dark); border-radius: 4px; padding: 3px 6px; }
 .credit a { color: #fff; font-weight: 700; }
 .credit a:hover { color: var(--red-400); }
 
