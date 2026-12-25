@@ -61,7 +61,7 @@ export const Filter = ({ size, className, strokeWidth }: P) => (
   <svg {...base(size)} className={className}><path d="M4 6h16M7 12h10M10 18h4" {...stroke(strokeWidth)} /></svg>
 );
 export const Star = ({ size = 16, className }: P) => (
-  <svg {...base(size)} className={className}><path d="M12 3.5l2.5 5.1 5.6.8-4 3.9 1 5.6L12 16.9 6.9 19l1-5.6-4-3.9 5.6-.8z" fill="currentColor" /></svg>
+  <svg {...base(size)} className={className} style={{ flex: 'none' }}><path d="M12 3.5l2.5 5.1 5.6.8-4 3.9 1 5.6L12 16.9 6.9 19l1-5.6-4-3.9 5.6-.8z" fill="currentColor" /></svg>
 );
 export const Shield = ({ size, className, strokeWidth }: P) => (
   <svg {...base(size)} className={className}><path d="M12 3l7 2.5v5.5c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V5.5z" {...stroke(strokeWidth)} /><path d="m9 12 2 2 4-4" {...stroke(strokeWidth)} /></svg>
