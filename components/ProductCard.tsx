@@ -6,6 +6,7 @@ import * as I from './Icons';
 import Stars from './Stars';
 import { useCart } from './CartContext';
 import { formatPrice, type Product } from '@/lib/data';
+import { reviewsWord } from '@/lib/plural';
 
 const TAG_LABEL: Record<string, { label: string; cls: string }> = {
   new: { label: 'Новинка', cls: s.tagNew },
@@ -39,7 +40,7 @@ export default function ProductCard({ p }: { p: Product }) {
       <div className={s.body}>
         <div className={s.rating}>
           <Stars value={p.rating} size={14} />
-          <span>{p.reviews} відгуків</span>
+          <span>{p.reviews} {reviewsWord(p.reviews)}</span>
         </div>
         <Link href={href} className={s.name}>{p.name}</Link>
 

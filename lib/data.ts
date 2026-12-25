@@ -33,13 +33,13 @@ export type Product = {
 export const CATEGORIES: Category[] = [
   { slug: 'knives', title: 'Ножі', icon: '/icons/cat-knives.svg', image: '/cat/knives.webp',
     blurb: 'Складані та фіксовані клинки з якісної сталі для щодення і виправ.' },
-  { slug: 'multitools', title: 'Мультитули', icon: '/icons/cat-multitools.svg', image: '/cat/multitools.webp',
+  { slug: 'multitools', title: 'Мультитули', icon: '/icons/cat-multitools.svg', image: '/cat/clean/multitools.webp',
     blurb: 'Компактні інструменти, що замінюють цілу майстерню у кишені.' },
-  { slug: 'sharpeners', title: 'Точила', icon: '/icons/cat-sharpeners.svg', image: '/cat/sharpeners.webp',
+  { slug: 'sharpeners', title: 'Точила', icon: '/icons/cat-sharpeners.svg', image: '/cat/clean/sharpeners.webp',
     blurb: 'Системи та камені, які повертають лезу заводську гостроту.' },
-  { slug: 'gear', title: 'Спорядження', icon: '/icons/cat-gear.svg', image: '/cat/gear.webp',
+  { slug: 'gear', title: 'Спорядження', icon: '/icons/cat-gear.svg', image: '/cat/clean/gear.webp',
     blurb: 'Сокири, лопати, набори та все для туризму й активного відпочинку.' },
-  { slug: 'accessories', title: 'Аксесуари', icon: '/icons/cat-accessories.svg', image: '/cat/accessories.webp',
+  { slug: 'accessories', title: 'Аксесуари', icon: '/icons/cat-accessories.svg', image: '/cat/clean/accessories.webp',
     blurb: 'Чохли, темляки, кліпси та дрібниці, що доповнюють вашу збірку.' },
   { slug: 'engraving', title: 'Гравіювання', icon: '/icons/cat-sharpeners.svg', image: '/cat/engraving.webp',
     blurb: 'Персональний логотип, ініціали чи напис — зробіть річ своєю.' },
@@ -52,15 +52,17 @@ const COLORS = {
   red: { name: 'Червоний', hex: '#b22a2c' },
   orange: { name: 'Помаранчевий', hex: '#d4732a' },
   steel: { name: 'Сталь', hex: '#c4c8cc' },
+  wood: { name: 'Дерево', hex: '#c99a62' },
 };
 
 const p = (n: number) => `/products/p${String(n).padStart(2, '0')}.webp`;
+const clean = (n: number) => `/products/clean/p${String(n).padStart(2, '0')}.webp`;
 const photo = (name: string) => `/products/${name}.webp`;
 
 export const PRODUCTS: Product[] = [
   {
     slug: 'krytsia-k704', name: 'Складаний ніж Krytsia K704', code: 'KR-704',
-    category: 'knives', price: 1070, image: p(32), gallery: [p(32), p(46)],
+    category: 'knives', price: 1070, image: clean(32), gallery: [clean(32), clean(46)],
     rating: 4.8, reviews: 63, inStock: true, tags: ['hit', 'top'],
     colors: [COLORS.black, COLORS.green, COLORS.grey],
     short: 'Надійний EDC-ніж із замком Axis і кліпсою для повсякденного носіння.',
@@ -74,7 +76,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k626-rd', name: 'Складаний ніж Krytsia K626 RD', code: 'KR-626-RD',
-    category: 'knives', price: 1320, oldPrice: 1490, image: p(22), gallery: [p(22), p(40)],
+    category: 'knives', price: 1320, oldPrice: 1490, image: p(22), gallery: [p(22), clean(40)],
     rating: 4.9, reviews: 91, inStock: true, tags: ['hit', 'sale'],
     colors: [COLORS.red, COLORS.black, COLORS.grey],
     short: 'Яскравий клинок із сатинуванням і впевненим бекелоком у руці.',
@@ -88,7 +90,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k707', name: 'Складаний ніж Krytsia K707', code: 'KR-707',
-    category: 'knives', price: 1320, image: p(9), gallery: [p(9)],
+    category: 'knives', price: 1320, image: clean(9), gallery: [clean(9)],
     rating: 4.7, reviews: 47, inStock: true, tags: ['new'],
     colors: [COLORS.black, COLORS.green],
     short: 'Класична «сімка» з ергономічним руків’ям і плавним відкриванням.',
@@ -102,7 +104,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k628-gy', name: 'Складаний ніж Krytsia K628 GY', code: 'KR-628-GY',
-    category: 'knives', price: 490, image: p(25), gallery: [p(25)],
+    category: 'knives', price: 490, image: clean(25), gallery: [clean(25)],
     rating: 4.6, reviews: 28, inStock: true, tags: ['hit'],
     colors: [COLORS.grey, COLORS.black],
     short: 'Доступний кишеньковий ніж із надійним фіксатором для щодення.',
@@ -116,7 +118,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-g7211', name: 'Складаний ніж Krytsia K7211 BK', code: 'KR-7211-BK',
-    category: 'knives', price: 1180, image: p(14), gallery: [p(14)],
+    category: 'knives', price: 1180, image: clean(14), gallery: [clean(14)],
     rating: 4.8, reviews: 54, inStock: true, tags: ['top'],
     colors: [COLORS.black],
     short: 'Тактичний чорний клинок із піскоструминним покриттям.',
@@ -130,7 +132,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k806-bk', name: 'Ніж Krytsia K806 BK з піхвами', code: 'KR-806-BK',
-    category: 'knives', price: 1650, image: p(28), gallery: [p(28), p(24), p(29)],
+    category: 'knives', price: 1650, image: clean(28), gallery: [clean(28), clean(24), clean(29)],
     rating: 4.9, reviews: 72, inStock: true, tags: ['hit', 'top'],
     colors: [COLORS.black, COLORS.green, COLORS.orange],
     short: 'Фіксований клинок із пластиковими піхвами та MOLLE-кріпленням.',
@@ -144,7 +146,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-multitool-m200', name: 'Мультитул Krytsia M200', code: 'KR-M200',
-    category: 'multitools', price: 1150, image: p(6), gallery: [p(6), p(11)],
+    category: 'multitools', price: 1150, image: p(6), gallery: [p(6), clean(11)],
     rating: 4.7, reviews: 39, inStock: true, tags: ['new', 'hit'],
     colors: [COLORS.steel, COLORS.black],
     short: '11 інструментів зі сталі: пасатижі, викрутки, відкривачка й ніж.',
@@ -227,14 +229,14 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-axe-trek', name: 'Сокира туристична Krytsia Trek', code: 'KR-TREK',
-    category: 'gear', price: 1490, image: photo('axe-trek'), gallery: [photo('axe-trek')],
+    category: 'gear', price: 1490, image: photo('axe-trek-v2'), gallery: [photo('axe-trek-v2')],
     rating: 4.8, reviews: 33, inStock: true, tags: ['hit'],
-    colors: [COLORS.black, COLORS.green],
-    short: 'Компактна сокира з чохлом — для табору, дров і виправ на природу.',
+    colors: [COLORS.wood],
+    short: 'Сокира з дерев’яним руків’ям і чохлом — для табору, дров і виправ на природу.',
     specs: [
       { k: 'Матеріал леза', v: 'Кована вуглецева сталь' },
       { k: 'Довжина', v: '380 мм' },
-      { k: 'Руків’я', v: 'Склопластик' },
+      { k: 'Руків’я', v: 'Дерево, чорне покриття' },
       { k: 'Чохол', v: 'Нейлоновий' },
       { k: 'Вага', v: '640 г' },
     ],
@@ -280,7 +282,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k619', name: 'Складаний ніж Krytsia K619', code: 'KR-619',
-    category: 'knives', price: 990, image: p(44), gallery: [p(44), p(21)],
+    category: 'knives', price: 990, image: clean(44), gallery: [clean(44), clean(21)],
     rating: 4.7, reviews: 41, inStock: true, tags: ['hit'],
     colors: [COLORS.black, COLORS.steel],
     short: 'Збалансований клинок для міста й виправ із надійним замком.',
@@ -294,7 +296,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k620g', name: 'Складаний ніж Krytsia K620 G', code: 'KR-620-G',
-    category: 'knives', price: 1003, image: p(37), gallery: [p(37)],
+    category: 'knives', price: 1003, image: clean(37), gallery: [clean(37)],
     rating: 4.8, reviews: 50, inStock: true, tags: ['top', 'new'],
     colors: [COLORS.green, COLORS.black],
     short: 'Олівковий клинок із сатинуванням — стримано й по-чоловічому.',
@@ -321,7 +323,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-multitool-m80', name: 'Мультитул Krytsia M80', code: 'KR-M80',
-    category: 'multitools', price: 540, image: p(16), gallery: [p(16)],
+    category: 'multitools', price: 540, image: clean(16), gallery: [clean(16)],
     rating: 4.4, reviews: 15, inStock: true, tags: ['hit'],
     colors: [COLORS.black, COLORS.steel],
     short: 'Мінімалістичний брелок-мультитул для ключів і поїздок.',
@@ -346,7 +348,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-k806-or', name: 'Ніж Krytsia K806 OR з піхвами', code: 'KR-806-OR',
-    category: 'knives', price: 1650, image: p(29), gallery: [p(29), p(28), p(24)],
+    category: 'knives', price: 1650, image: clean(29), gallery: [clean(29), clean(28), clean(24)],
     rating: 4.8, reviews: 35, inStock: true, tags: ['top'],
     colors: [COLORS.orange, COLORS.black, COLORS.green],
     short: 'Помітний помаранчевий варіант — легко знайти у траві чи рюкзаку.',
@@ -373,15 +375,15 @@ export const PRODUCTS: Product[] = [
   },
   {
     slug: 'krytsia-machete-bush', name: 'Мачете Krytsia Bush', code: 'KR-BUSH',
-    category: 'gear', price: 1290, image: p(3), gallery: [p(3)],
+    category: 'gear', price: 1290, image: photo('machete-bush'), gallery: [photo('machete-bush')],
     rating: 4.6, reviews: 18, inStock: true, tags: ['new', 'top'],
-    colors: [COLORS.black, COLORS.green],
+    colors: [COLORS.black],
     short: 'Довгий клинок для розчищення хащів і робіт у польових умовах.',
     specs: [
-      { k: 'Сталь клинка', v: '3Cr13, чорне покриття' },
+      { k: 'Сталь клинка', v: '3Cr13' },
       { k: 'Довжина клинка', v: '330 мм' },
-      { k: 'Руків’я', v: 'Гумоване, антиковзне' },
-      { k: 'Чохол', v: 'Нейлоновий, MOLLE' },
+      { k: 'Руків’я', v: 'Чорне, на заклепках' },
+      { k: 'Чохол', v: 'Нейлоновий, хакі' },
       { k: 'Вага', v: '520 г' },
     ],
   },

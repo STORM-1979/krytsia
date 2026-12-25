@@ -40,8 +40,8 @@ export default function BrandStory() {
           <Reveal delay={2}>
             <div className={s.storyImages}>
               <div><img src="/cat/knives.webp" alt="Ножі Krytsia" /></div>
-              <div><img src="/cat/multitools.webp" alt="Мультитули Krytsia" /></div>
-              <div><img src="/tex/about-photo.webp" alt="Спорядження Krytsia" /></div>
+              <div><img src="/cat/clean/multitools.webp" alt="Мультитули Krytsia" /></div>
+              <div><img src="/tex/clean/about-photo.webp" alt="Спорядження Krytsia" /></div>
             </div>
           </Reveal>
         </div>

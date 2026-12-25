@@ -16,7 +16,7 @@ export const MEGA: MegaCategory[] = [
       { title: 'За призначенням', links: ['Кишенькові', 'Туристичні', 'Тактичні', 'Мисливські', 'Кухонні'] },
       { title: 'За типом замка', links: ['Axis Lock', 'Liner Lock', 'Back Lock', 'Frame Lock', 'Button Lock'] },
       { title: 'За матеріалом клинка', links: ['Сталь 440C', 'Сталь 8Cr14MoV', 'Сталь 420', 'Дамаск'] },
-      { title: 'Серії', links: ['Серія K6', 'Серія K7', 'Серія K8', 'Firebird FH', 'Авторські'] },
+      { title: 'Серії', links: ['Серія K6', 'Серія K7', 'Серія K8', 'Серія K9', 'Авторські'] },
     ],
     featured: { label: 'Усі ножі', href: '/catalog?cat=knives' },
   },

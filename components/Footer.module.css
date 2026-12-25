@@ -1,7 +1,7 @@
 .footer { position: relative; background: var(--ink); color: var(--on-dark-2); overflow: hidden; }
 .footer::before {
   content: ''; position: absolute; inset: 0;
-  background-image: url('/tex/footer.webp'); background-size: cover; background-position: center;
+  background-image: url('/tex/clean/footer.webp'); background-size: cover; background-position: center;
   opacity: 0.10; pointer-events: none;
 }
 .inner { position: relative; z-index: 1; }

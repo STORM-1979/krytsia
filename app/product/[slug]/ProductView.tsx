@@ -6,6 +6,7 @@ import * as I from '@/components/Icons';
 import Stars from '@/components/Stars';
 import { useCart } from '@/components/CartContext';
 import { formatPrice, type Product } from '@/lib/data';
+import { reviewsWord } from '@/lib/plural';
 
 const TAG_LABEL: Record<string, string> = { new: 'Новинка', hit: 'Хіт', sale: 'Акція', top: 'Топ' };
 
@@ -42,7 +43,7 @@ export default function ProductView({ p }: { p: Product }) {
         <h1 className={s.title}>{p.name}</h1>
         <div className={s.meta}>
           <span className={s.rate}><Stars value={p.rating} size={16} /> {p.rating.toFixed(1)}</span>
-          <span>· {p.reviews} відгуків</span>
+          <span>· {p.reviews} {reviewsWord(p.reviews)}</span>
           <span className={s.code}>· Артикул: {p.code}</span>
         </div>
         <p className={s.short}>{p.short}</p>

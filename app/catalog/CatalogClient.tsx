@@ -7,6 +7,7 @@ import s from './catalog.module.css';
 import ProductCard from '@/components/ProductCard';
 import * as I from '@/components/Icons';
 import { PRODUCTS, CATEGORIES } from '@/lib/data';
+import { productsWord } from '@/lib/plural';
 
 const SORTS = [
   { key: 'pop', label: 'Популярні' },
@@ -120,7 +121,7 @@ export default function CatalogClient() {
             {activeCat && <><I.ChevronRight size={13} /> <span>{activeCat.title}</span></>}
           </nav>
           <h1 className={s.h1}>{title.includes('«') ? title : <>{title} <b>Krytsia</b></>}</h1>
-          <p className={s.count}>{list.length} товарів</p>
+          <p className={s.count}>{list.length} {productsWord(list.length)}</p>
         </div>
       </div>
 

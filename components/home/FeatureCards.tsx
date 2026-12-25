@@ -4,9 +4,9 @@ import Reveal from '../Reveal';
 import { ArrowRight } from '../Icons';
 
 const CARDS = [
-  { title: 'Гостро як із заводу', text: 'Системи й камені, що повертають лезу ідеальну кромку.', img: '/cat/sharpeners.webp', href: '/catalog?cat=sharpeners' },
-  { title: 'Один інструмент — десятки задач', text: 'Мультитули, що замінюють цілу майстерню у кишені.', img: '/cat/multitools.webp', href: '/catalog?cat=multitools' },
-  { title: 'Готові до виправ', text: 'Спорядження, перевірене полем і часом.', img: '/tex/about-photo.webp', href: '/catalog?cat=gear' },
+  { title: 'Гостро як із заводу', text: 'Системи й камені, що повертають лезу ідеальну кромку.', img: '/cat/clean/sharpeners.webp', href: '/catalog?cat=sharpeners' },
+  { title: 'Один інструмент — десятки задач', text: 'Мультитули, що замінюють цілу майстерню у кишені.', img: '/cat/clean/multitools.webp', href: '/catalog?cat=multitools' },
+  { title: 'Готові до виправ', text: 'Спорядження, перевірене полем і часом.', img: '/tex/clean/about-photo.webp', href: '/catalog?cat=gear' },
 ];
 
 export default function FeatureCards() {
