@@ -17,10 +17,16 @@ export default function Header() {
   const [q, setQ] = useState('');
   const router = useRouter();
   const closeTimer = useRef<number | null>(null);
+  const hoverOpened = useRef(false); // menu was opened by hover: the first click must not close it
   const { count, setOpen } = useCart();
 
   const openMega = () => { if (closeTimer.current) window.clearTimeout(closeTimer.current); setMegaOpen(true); };
   const closeMega = () => { closeTimer.current = window.setTimeout(() => setMegaOpen(false), 120); };
+
+  const enterMega = () => { hoverOpened.current = true; openMega(); };
+  const clickMega = () => {
+    if (hoverOpened.current) { hoverOpened.current = false; openMega(); } else setMegaOpen((v) => !v);
+  };
 
   const submitSearch = (e: React.FormEvent) => {
     e.preventDefault();
@@ -82,10 +88,10 @@ export default function Header() {
 
             <Link href="/" className={s.logo}><Logo height={34} /></Link>
 
-            <div className={s.megaWrap} onMouseEnter={openMega} onMouseLeave={closeMega}>
+            <div className={s.megaWrap} onMouseEnter={enterMega} onMouseLeave={closeMega}>
               <button
                 className={`${s.catBtn} ${megaOpen ? s.catBtnActive : ''}`}
-                onClick={() => setMegaOpen((v) => !v)}
+                onClick={clickMega}
                 aria-expanded={megaOpen}
               >
                 <I.Grid size={20} className={s.bars} /> Каталог <I.ChevronDown size={16} />
